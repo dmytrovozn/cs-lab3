@@ -1,3 +1,14 @@
+- matrixmult.cpp - вихідний код програми;
+- script.sh - сценарій компіляції з різними параметрами оптимізації та CPU extensions;
+- results.csv - результати 5 запусків для кожної конфігурації;
+- cpu_extensions.txt - інформація про процесор та підтримувані CPU extensions.
+
+
+
+
+
+
+
 Pure C/C++ Matrix Multiplication Implementations Plus Test Suite
 ================================================================
 
